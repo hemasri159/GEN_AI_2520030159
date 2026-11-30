@@ -1,0 +1,43 @@
+Experiment: Implement Autoregressive Text Generation Using Python.
+
+1. Aim
+To implement an autoregressive text generation model using Python that predicts the next word based on the current word and generates text sequentially.
+
+2. Objectives
+- To understand the concept of autoregressive text generation.
+- To perform word tokenization.
+- To build a next-word prediction dictionary.
+- To predict the next word using random selection.
+- To generate text sequentially using previously predicted words.
+
+3. Software Requirements
+- Python
+- Visual Studio Code
+- PyTorch
+- Transformers
+
+4. Theory
+Autoregression:
+
+Autoregression is a technique in which the next output is predicted based on previously generated outputs.
+
+In text generation, the model predicts the next word using the current word and continues generating words one after another.
+
+5. Algorithm
+1. Import the required random library.
+2. Define the training text.
+3. Convert the text into lowercase words.
+4. Perform tokenization using split().
+5. Create an empty dictionary to store next-word relationships.
+6. Build the next-word dictionary by iterating through the words.
+7. Define the text generation function.
+8. Select the next word randomly from the dictionary.
+9. Append the predicted word to the generated sequence.
+10. Repeat the process until the maximum number of words is reached.
+11. Display the generated text.
+
+6. Result
+Successfully implemented an autoregressive text generation program using Python. The program generated text by predicting subsequent words based on the current word.
+
+7. Conclusion
+The experiment demonstrates the working of autoregressive text generation, where each predicted word becomes the input for generating the next word. This technique forms the basic concept behind sequential language generation.
