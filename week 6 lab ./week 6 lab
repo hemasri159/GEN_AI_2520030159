@@ -1,0 +1,66 @@
+Title
+Golden Question Set Evaluation using Llama 3.2 – Baseline Run (Release v0.1)
+
+1. Aim
+To create a golden question set containing questions, expected answers, keywords and sources, and evaluate the performance of the Llama 3.2 language model using Ollama by performing a baseline evaluation.
+
+2. Objectives
+To create a golden question set with 30 questions and expected answers.
+To run the Llama 3.2 model locally using Ollama.
+To generate answers for the given questions using the language model.
+To evaluate generated answers using keyword-based scoring.
+To calculate average keyword coverage and identify questions that need review.
+To save the evaluation results in a CSV file as Release v0.1.
+
+3. Software Requirements
+Python
+Visual Studio Code
+Ollama
+Llama 3.2 model
+Requests Python library
+
+4. Description
+This experiment performs a baseline evaluation of a Large Language Model (LLM) using a predefined golden question set.
+The golden question set contains 30 questions related to Generative AI concepts, tokenization, embeddings, positional encoding and text generation. Each question includes an expected answer, keywords and a reference source.
+The Llama 3.2 model is executed locally through Ollama. 
+The generated answers are compared against the expected keywords to calculate a keyword coverage score.
+Based on the score, each response is classified as PASS or REVIEW. Finally, all evaluation results are stored in a CSV file named baseline_results.csv.
+
+5. Methodology
+Create the project folder containing main.py, golden_set.json and requirements.txt.
+Install the required Python library using pip.
+Install and configure Ollama.
+Download the Llama 3.2 model.
+Load the golden question set containing 30 questions.
+Send each question to the Llama 3.2 model.
+Generate answers using the model.
+Compare generated answers with the expected keywords.
+Calculate keyword matching scores.
+Save the evaluation results in baseline_results.csv.
+
+6. Evaluation Criteria
+PASS: Keyword coverage score is greater than or equal to 60%.
+REVIEW: Keyword coverage score is below 60%.
+ERROR: Occurs when a question request fails during execution.
+
+7. Output
+The program generates the following output:
+baseline_results.csv
+It contains:
+Question ID
+Question
+Expected Answer
+LLM Answer
+Matched Keywords
+Missing Keywords
+Score
+Status
+Source
+Model
+Release Version
+
+8. Expected Result
+The program evaluates all 30 questions using the Llama 3.2 model, calculates keyword coverage scores, displays PASS or REVIEW status, calculates average keyword coverage and generates the CSV evaluation report.
+
+9. Conclusion
+The baseline evaluation of the Llama 3.2 language model was successfully performed using Ollama. The model generated responses for the golden question set, and the responses were evaluated using keyword-based scoring. The evaluation results were saved in baseline_results.csv and the experiment was labelled as Release v0.1.
