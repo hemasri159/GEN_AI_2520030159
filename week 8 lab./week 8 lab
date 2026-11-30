@@ -1,1 +1,41 @@
+Experiment: Implement Scaled Dot-Product Attention and Multi-Head Attention from Scratch Using PyTorch.
 
+1. Aim
+To implement Scaled Dot-Product Attention and Multi-Head Attention mechanisms using PyTorch and understand how attention weights are calculated and applied to input sequences.
+
+2. Objectives
+- To understand the concept of Scaled Dot-Product Attention.
+- To calculate Query, Key and Value matrices.
+- To compute attention scores and attention weights using Softmax.
+- To implement Multi-Head Attention using PyTorch.
+- To understand how multiple attention heads process input data.
+
+3. Software Requirements
+- Python
+- Visual Studio Code
+- PyTorch
+- NumPy
+
+4. Theory
+Scaled Dot-Product Attention:
+It is an attention mechanism that calculates the similarity between Query and Key vectors, scales the scores, applies Softmax, and multiplies the resulting attention weights with the Value vectors.
+Multi-Head Attention:
+Multi-Head Attention allows the model to focus on different parts of the input sequence simultaneously by using multiple attention heads.
+
+5. Algorithm
+1. Import PyTorch and required libraries.
+2. Define the Scaled Dot-Product Attention function.
+3. Calculate Query-Key similarity scores.
+4. Scale the scores using the square root of the key dimension.
+5. Apply Softmax to obtain attention weights.
+6. Multiply attention weights with Value vectors.
+7. Define the Multi-Head Attention class.
+8. Split Query, Key and Value into multiple heads.
+9. Combine the attention outputs.
+10. Display the final output and tensor shapes.
+
+6. Result
+Successfully implemented Scaled Dot-Product Attention and Multi-Head Attention using PyTorch. The program generated attention weights, attention outputs, and their corresponding tensor shapes.
+
+7. Conclusion
+The experiment demonstrates how attention mechanisms help neural networks focus on relevant information in input sequences. Multi-Head Attention enables the model to capture different relationships within the input data.
