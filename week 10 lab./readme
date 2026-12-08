@@ -1,0 +1,35 @@
+Experiment: BERT vs GPT-2 vs FLAN-T5 – Transformer Comparison
+
+1. Aim
+To implement and compare three Transformer models (BERT, GPT-2, and FLAN-T5) and understand their performance in different Natural Language Processing (NLP) tasks.
+
+2. Objective
+- Understand different Transformer architectures.
+- Implement three pretrained models using Python.
+- Compare text understanding and text generation capabilities.
+
+3. Technologies Used
+- Python
+- Hugging Face Transformers
+- PyTorch
+- BERT, GPT-2 and FLAN-T5
+
+4. Modules / Tasks Implemented
+1. Model Loading: Load all three pretrained Transformer models.
+2. Fill in the Missing Word: Predict suitable words in a given sentence.
+3. Sentence Continuation: Generate meaningful continuation for a sentence.
+4. Text Summarization: Generate a short summary of a given paragraph.
+5. Model Comparison: Compare the outputs of all three models.
+
+5. What the Code Contains
+- Importing required libraries.
+- Loading BERT, GPT-2 and FLAN-T5.
+- Creating a text generation function for FLAN-T5.
+- Performing three NLP tasks.
+- Displaying the generated outputs.
+
+6. Result
+Successfully implemented and compared three Transformer models and understood their different capabilities in text understanding, prediction, and generation.
+
+7. Conclusion
+BERT is suitable for understanding text, GPT-2 for text generation, and FLAN-T5 for instruction-based tasks such as summarization and sentence continuation.
